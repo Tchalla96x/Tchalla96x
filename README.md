@@ -78,10 +78,10 @@
 
 <!--START_SECTION:activity-->
 1. Add files via upload · 20/12/2026
-2. Refactor activity update workflow for README · 20/12/2026
-3. Remove README commit step if no changes · 20/12/2026
-4. Update README.md · 20/12/2026
-5. Enhance README update workflow with recent activity · 20/12/2026
+2. Add gamer version badge to README · 20/12/2026
+3. Update about-card.svg with new text and colors · 20/12/2026
+4. Add project-ignis.svg file · 20/12/2026
+5. Update SVG content for project-ignis · 20/12/2026
 <!--END_SECTION:activity-->
 
 ## <img src="profile/title-contact.svg" width="900" alt="07 / Contato" />
