@@ -13,82 +13,36 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Atualizar seção de atividade recente
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python3 <<'PY'
-          import json, os, re, urllib.request
-          from datetime import datetime
+          import re, subprocess
 
-          USER = "Tchalla96x"
-          req = urllib.request.Request(
-              f"https://api.github.com/users/{USER}/events/public?per_page=100",
-              headers={
-                  "Accept": "application/vnd.github+json",
-                  "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
-                  "User-Agent": "profile-activity",
-              },
+          log = subprocess.check_output(
+              ["git", "log", "-30", "--date=format:%d/%m/%Y",
+               "--pretty=format:%ad|%s", "--no-merges"],
+              text=True,
           )
-          with urllib.request.urlopen(req) as resp:
-              events = json.load(resp)
-
           lines, seen = [], set()
-          for e in events:
-              t, repo = e.get("type"), e.get("repo", {}).get("name", "")
-              if not repo or (t, repo) in seen:
+          for row in log.splitlines():
+              date, _, msg = row.partition("|")
+              msg = msg.strip()
+              if not msg or msg.startswith("Update README with recent activity"):
                   continue
-              date = datetime.fromisoformat(
-                  e["created_at"].replace("Z", "+00:00")
-              ).strftime("%d/%m/%Y")
-              p = e.get("payload", {})
-              if t == "PushEvent":
-                  n = len(p.get("commits", [])) or p.get("size", 1)
-                  text = f"Enviou {n} commit{'s' if n != 1 else ''} para [{repo}](https://github.com/{repo})"
-              elif t == "CreateEvent" and p.get("ref_type") == "repository":
-                  text = f"Criou o repositório [{repo}](https://github.com/{repo})"
-              elif t == "PullRequestEvent":
-                  pr = p.get("pull_request", {})
-                  verb = "Mesclou" if pr.get("merged") else "Abriu"
-                  text = f"{verb} o pull request [#{pr.get('number')}]({pr.get('html_url')}) em [{repo}](https://github.com/{repo})"
-              elif t == "IssuesEvent":
-                  issue = p.get("issue", {})
-                  verb = "Fechou" if p.get("action") == "closed" else "Abriu"
-                  text = f"{verb} a issue [#{issue.get('number')}]({issue.get('html_url')}) em [{repo}](https://github.com/{repo})"
-              elif t == "ReleaseEvent":
-                  rel = p.get("release", {})
-                  text = f"Publicou a release [{rel.get('tag_name')}]({rel.get('html_url')}) de [{repo}](https://github.com/{repo})"
-              else:
+              key = (date, msg)
+              if key in seen:
                   continue
-              seen.add((t, repo))
-              lines.append(f"{len(lines) + 1}. {text} · {date}")
+              seen.add(key)
+              lines.append(f"{len(lines) + 1}. {msg} · {date}")
               if len(lines) >= 5:
                   break
 
-          print(f"Eventos recebidos: {len(events)}; linhas geradas: {len(lines)}")
+          print(f"Linhas geradas: {len(lines)}")
           if not lines:
-              req2 = urllib.request.Request(
-                  f"https://api.github.com/users/{USER}/repos?sort=pushed&per_page=5",
-                  headers={
-                      "Accept": "application/vnd.github+json",
-                      "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
-                      "User-Agent": "profile-activity",
-                  },
-              )
-              with urllib.request.urlopen(req2) as resp:
-                  repos = json.load(resp)
-              for r in repos:
-                  date = datetime.fromisoformat(
-                      r["pushed_at"].replace("Z", "+00:00")
-                  ).strftime("%d/%m/%Y")
-                  lines.append(
-                      f"{len(lines) + 1}. Atualizou [{r['full_name']}]"
-                      f"({r['html_url']}) · {date}"
-                  )
-              if not lines:
-                  print("Sem atividade pública; README intocado.")
-                  raise SystemExit(0)
+              raise SystemExit(0)
 
           with open("README.md", encoding="utf-8") as f:
               readme = f.read()
@@ -98,3 +52,20 @@ jobs:
               readme,
               flags=re.S,
           )
+          if new != readme:
+              with open("README.md", "w", encoding="utf-8") as f:
+                  f.write(new)
+              print("\n".join(lines))
+          PY
+
+      - name: Commit se houve mudança
+        run: |
+          if git diff --quiet README.md; then
+            echo "Sem mudanças para commitar."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "Update README with recent activity"
+            git push
+          fi
