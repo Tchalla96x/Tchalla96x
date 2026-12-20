@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="120" viewBox="0 0 900 120">
+<rect width="900" height="120" fill="#080C20"/>
+<g font-family="Courier New, monospace" font-weight="900" text-anchor="middle">
+<text x="454" y="76" font-size="46" fill="#000" letter-spacing="4">▶ PRESS START ◀</text>
+<text x="450" y="72" font-size="46" fill="#FFD34E" letter-spacing="4">▶ PRESS START ◀
+<animate attributeName="opacity" values="1;0.25;1" dur="1s" repeatCount="indefinite"/>
+<animate attributeName="font-size" values="46;52;46" dur="1s" repeatCount="indefinite"/></text>
+</g></svg>

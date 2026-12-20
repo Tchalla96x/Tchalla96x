@@ -1,13 +1,9 @@
 <p align="center">
-  <img src="profile-gamer/splash.svg" width="100%" alt="TCHALLA96X — carregando o jogo" />
-</p>
-
-<p align="center">
   <a href="README.md"><img src="https://img.shields.io/badge/VOLTAR-VERSAO%20PROFISSIONAL-10245C?style=for-the-badge&labelColor=080C20" alt="Voltar para a versão profissional" /></a>
 </p>
 
 <p align="center">
-  <img src="profile-gamer/topo.png" width="100%" alt="TCHALLA96X — Márcio Patrick, Full Stack Developer" />
+  <img src="profile-gamer/press-start.svg" width="100%" alt="Press Start" />
 </p>
 
 <p align="center">
@@ -23,9 +19,9 @@
 </p>
 
 <p align="center">
-  <a href="projects/argus.md"><img src="https://img.shields.io/badge/MISSAO-ARGUS-39FF6A?style=for-the-badge&labelColor=080C20" alt="ARGUS" /></a>
-  <a href="projects/ignis.md"><img src="https://img.shields.io/badge/MISSAO-IGNIS-FF8A24?style=for-the-badge&labelColor=080C20" alt="IGNIS" /></a>
-  <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="https://img.shields.io/badge/JOGAR-UNIVERSO%20ZUNTRYX-FF5EA8?style=for-the-badge&labelColor=080C20" alt="Universo Zuntryx" /></a>
+  <a href="projects/argus.md"><img src="profile-gamer/btn-argus.svg" width="31%" alt="Abrir missão ARGUS" /></a>
+  <a href="projects/ignis.md"><img src="profile-gamer/btn-ignis.svg" width="31%" alt="Abrir missão IGNIS" /></a>
+  <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="profile-gamer/btn-zuntryx.svg" width="31%" alt="Jogar Universo Zuntryx" /></a>
 </p>
 
 <p align="center">
