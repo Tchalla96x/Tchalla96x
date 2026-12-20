@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="42" viewBox="0 0 900 42">
+<rect width="900" height="42" fill="#080C20"/>
+<g fill="#FFD34E" font-family="Courier New, monospace" font-size="22" font-weight="900">
+<text y="30">★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★ ★
+<animate attributeName="x" values="-220;0" dur="2.4s" repeatCount="indefinite"/></text></g>
+<rect y="36" width="900" height="4" fill="#246BFF">
+<animate attributeName="fill" values="#246BFF;#52E5FF;#A855F7;#246BFF" dur="2.4s" repeatCount="indefinite"/></rect>
+</svg>
