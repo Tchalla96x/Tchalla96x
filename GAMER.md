@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="profile-gamer/topo.png" width="100%" alt="TCHALLA96X — Márcio Patrick, Full Stack Developer" />
+</p>
+
+<p align="center">
   <img src="profile-gamer/press-start.svg" width="100%" alt="Press Start" />
 </p>
 
@@ -27,38 +31,47 @@
   <img src="profile-gamer/missoes-titulo.png" width="100%" alt="Missões em destaque" />
 </p>
 
+<table>
+<tr>
+<td width="33%" valign="top">
 <details>
-<summary><img src="profile-gamer/missao-argus.png" width="96%" alt="Missão ARGUS" /></summary>
+<summary><img src="profile-gamer/missao-argus.png" width="100%" alt="Missão ARGUS" /></summary>
 
-**★ ARGUS — Controle e rastreabilidade operacional**
+**★ ARGUS**
 
-Conferência documental, tratamento de divergências e liberação para armazenamento, com indicadores, auditoria e SLA de 24 horas. Status: em desenvolvimento pessoal contínuo, código privado.
+Controle e rastreabilidade operacional. Conferência documental, divergências, liberação, auditoria e SLA de 24 horas. Status: em desenvolvimento pessoal, código privado.
 
-<a href="projects/argus.md"><img src="https://img.shields.io/badge/CONTINUE-ARGUS-39FF6A?style=for-the-badge&labelColor=080C20" alt="Continue para a página completa do ARGUS" /></a>
+<a href="projects/argus.md"><img src="https://img.shields.io/badge/CONTINUE-ARGUS-39FF6A?style=for-the-badge&labelColor=080C20" alt="Continue ARGUS" /></a>
 
 </details>
-
+</td>
+<td width="33%" valign="top">
 <details>
-<summary><img src="profile-gamer/missao-ignis.png" width="96%" alt="Missão IGNIS" /></summary>
+<summary><img src="profile-gamer/missao-ignis.png" width="100%" alt="Missão IGNIS" /></summary>
 
-**★ IGNIS — Gestão de materiais inflamáveis**
+**★ IGNIS**
 
-Controle, rastreabilidade e conformidade de inflamáveis, estudado a partir de ANAC 458/2017, NR-20 e RBAC 145. Status: em pausa, código privado.
+Gestão de materiais inflamáveis, controle e conformidade a partir de ANAC 458/2017, NR-20 e RBAC 145. Status: em pausa, código privado.
 
-<a href="projects/ignis.md"><img src="https://img.shields.io/badge/CONTINUE-IGNIS-FF8A24?style=for-the-badge&labelColor=080C20" alt="Continue para a página completa do IGNIS" /></a>
+<a href="projects/ignis.md"><img src="https://img.shields.io/badge/CONTINUE-IGNIS-FF8A24?style=for-the-badge&labelColor=080C20" alt="Continue IGNIS" /></a>
 
 </details>
-
+</td>
+<td width="33%" valign="top">
 <details>
-<summary><img src="profile-gamer/missao-zuntryx.png" width="96%" alt="Missão Zuntryx" /></summary>
+<summary><img src="profile-gamer/missao-zuntryx.png" width="100%" alt="Missão Zuntryx" /></summary>
 
-**★ ZUNTRYX — Ecossistema de agentes de inteligência artificial**
+**★ ZUNTRYX**
 
-Universo interativo com cidades, agentes e sala de conferência. Status: projeto pessoal ativo, jogável agora.
+Ecossistema de agentes de inteligência artificial, cidades e sala de conferência. Status: projeto pessoal ativo, jogável agora.
 
-<a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="https://img.shields.io/badge/CONTINUE-JOGAR%20ZUNTRYX-FF5EA8?style=for-the-badge&labelColor=080C20" alt="Continue para o Universo Zuntryx" /></a>
+<a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="https://img.shields.io/badge/CONTINUE-JOGAR-FF5EA8?style=for-the-badge&labelColor=080C20" alt="Continue Zuntryx" /></a>
 
 </details>
+</td>
+</tr>
+</table>
+
 
 
 
