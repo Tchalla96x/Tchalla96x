@@ -22,12 +22,13 @@
   <img src="profile-gamer/divisor-animado.svg" width="100%" alt="" />
 </p>
 
+
 <p align="center">
-  <img src="profile-gamer/missoes.png" width="100%" alt="Missões em destaque: ARGUS, IGNIS e Zuntryx" />
+  <img src="profile-gamer/missoes-titulo.png" width="100%" alt="Missões em destaque" />
 </p>
 
 <details>
-<summary><img src="profile-gamer/btn-argus.svg" width="96%" alt="Missão ARGUS" /></summary>
+<summary><img src="profile-gamer/missao-argus.png" width="96%" alt="Missão ARGUS" /></summary>
 
 **★ ARGUS — Controle e rastreabilidade operacional**
 
@@ -38,7 +39,7 @@ Conferência documental, tratamento de divergências e liberação para armazena
 </details>
 
 <details>
-<summary><img src="profile-gamer/btn-ignis.svg" width="96%" alt="Missão IGNIS" /></summary>
+<summary><img src="profile-gamer/missao-ignis.png" width="96%" alt="Missão IGNIS" /></summary>
 
 **★ IGNIS — Gestão de materiais inflamáveis**
 
@@ -49,7 +50,7 @@ Controle, rastreabilidade e conformidade de inflamáveis, estudado a partir de A
 </details>
 
 <details>
-<summary><img src="profile-gamer/btn-zuntryx.svg" width="96%" alt="Missão Zuntryx" /></summary>
+<summary><img src="profile-gamer/missao-zuntryx.png" width="96%" alt="Missão Zuntryx" /></summary>
 
 **★ ZUNTRYX — Ecossistema de agentes de inteligência artificial**
 
