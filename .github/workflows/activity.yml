@@ -66,9 +66,29 @@ jobs:
               if len(lines) >= 5:
                   break
 
+          print(f"Eventos recebidos: {len(events)}; linhas geradas: {len(lines)}")
           if not lines:
-              print("Sem atividade pública recente; README intocado.")
-              raise SystemExit(0)
+              req2 = urllib.request.Request(
+                  f"https://api.github.com/users/{USER}/repos?sort=pushed&per_page=5",
+                  headers={
+                      "Accept": "application/vnd.github+json",
+                      "Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}",
+                      "User-Agent": "profile-activity",
+                  },
+              )
+              with urllib.request.urlopen(req2) as resp:
+                  repos = json.load(resp)
+              for r in repos:
+                  date = datetime.fromisoformat(
+                      r["pushed_at"].replace("Z", "+00:00")
+                  ).strftime("%d/%m/%Y")
+                  lines.append(
+                      f"{len(lines) + 1}. Atualizou [{r['full_name']}]"
+                      f"({r['html_url']}) · {date}"
+                  )
+              if not lines:
+                  print("Sem atividade pública; README intocado.")
+                  raise SystemExit(0)
 
           with open("README.md", encoding="utf-8") as f:
               readme = f.read()
@@ -78,23 +98,3 @@ jobs:
               readme,
               flags=re.S,
           )
-          if new != readme:
-              with open("README.md", "w", encoding="utf-8") as f:
-                  f.write(new)
-              print("README atualizado:")
-              print("\n".join(lines))
-          else:
-              print("Nada mudou.")
-          PY
-
-      - name: Commit se houve mudança
-        run: |
-          if git diff --quiet README.md; then
-            echo "Sem mudanças para commitar."
-          else
-            git config user.name "github-actions[bot]"
-            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add README.md
-            git commit -m "Update README with recent activity"
-            git push
-          fi
