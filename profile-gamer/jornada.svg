@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+<rect width="900" height="280" fill="#081233"/>
+<rect x="10" y="10" width="880" height="260" fill="#0B1A45" stroke="#587EFF" stroke-width="5">
+<animate attributeName="stroke" values="#587EFF;#52E5FF;#A855F7;#587EFF" dur="3s" repeatCount="indefinite"/></rect>
+<g font-family="Courier New, monospace" font-weight="900">
+<text x="50" y="66" font-size="32" fill="#FFD34E">▶ JORNADA
+<animate attributeName="opacity" values="1;0.6;1" dur="1.6s" repeatCount="indefinite"/></text>
+<text x="50" y="118" font-size="25" fill="#F1F1FF">★ MUNDO 1 — OPERAÇÕES E SUPRIMENTOS</text><text x="50" y="160" font-size="25" fill="#F1F1FF">★ MUNDO 2 — DESENVOLVIMENTO DE SISTEMAS</text><text x="50" y="202" font-size="25" fill="#F1F1FF">▶ MUNDO 3 — DADOS, AUTOMAÇÃO E IA  [JOGANDO]</text></g></svg>

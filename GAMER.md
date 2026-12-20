@@ -27,7 +27,7 @@
 </p>
 
 <details>
-<summary><img src="profile-gamer/btn-argus.svg" width="31%" alt="Missão ARGUS" /></summary>
+<summary><img src="profile-gamer/btn-argus.svg" width="96%" alt="Missão ARGUS" /></summary>
 
 **★ ARGUS — Controle e rastreabilidade operacional**
 
@@ -38,7 +38,7 @@ Conferência documental, tratamento de divergências e liberação para armazena
 </details>
 
 <details>
-<summary><img src="profile-gamer/btn-ignis.svg" width="31%" alt="Missão IGNIS" /></summary>
+<summary><img src="profile-gamer/btn-ignis.svg" width="96%" alt="Missão IGNIS" /></summary>
 
 **★ IGNIS — Gestão de materiais inflamáveis**
 
@@ -49,7 +49,7 @@ Controle, rastreabilidade e conformidade de inflamáveis, estudado a partir de A
 </details>
 
 <details>
-<summary><img src="profile-gamer/btn-zuntryx.svg" width="31%" alt="Missão Zuntryx" /></summary>
+<summary><img src="profile-gamer/btn-zuntryx.svg" width="96%" alt="Missão Zuntryx" /></summary>
 
 **★ ZUNTRYX — Ecossistema de agentes de inteligência artificial**
 
@@ -59,6 +59,27 @@ Universo interativo com cidades, agentes e sala de conferência. Status: projeto
 
 </details>
 
+
+
+<p align="center">
+  <img src="profile-gamer/divisor-animado.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="profile-gamer/jornada.svg" width="100%" alt="Jornada" />
+</p>
+
+<p align="center">
+  <img src="profile-gamer/habilidades.svg" width="100%" alt="Habilidades" />
+</p>
+
+<p align="center">
+  <img src="profile-gamer/conquistas.svg" width="100%" alt="Conquistas" />
+</p>
+
+<p align="center">
+  <img src="profile-gamer/objetivo.svg" width="100%" alt="Objetivo profissional" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/m%C3%A1rcio-patrick-846330390"><img src="https://img.shields.io/badge/LINKEDIN-080C20?style=for-the-badge&logo=linkedin&logoColor=52E5FF" alt="LinkedIn" /></a>

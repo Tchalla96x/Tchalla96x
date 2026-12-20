@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="300" height="90" viewBox="0 0 300 90">
-<rect width="300" height="90" fill="#080C20"/>
-<rect x="8" y="14" width="284" height="62" fill="#10245C" stroke="#39FF6A" stroke-width="4">
-<animate attributeName="stroke-width" values="4;9;4" dur="1s" begin="0s" repeatCount="indefinite"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="76" viewBox="0 0 900 76">
+<rect width="900" height="76" fill="#080C20"/>
+<rect x="6" y="8" width="888" height="60" fill="#10245C" stroke="#39FF6A" stroke-width="4">
+<animate attributeName="stroke-width" values="4;8;4" dur="1s" begin="0s" repeatCount="indefinite"/>
 <animate attributeName="fill" values="#10245C;#17306E;#10245C" dur="1s" begin="0s" repeatCount="indefinite"/></rect>
-<text x="150" y="55" font-family="Courier New, monospace" font-size="25" font-weight="900" fill="#39FF6A" text-anchor="middle">▶ ARGUS
+<text x="36" y="50" font-family="Courier New, monospace" font-size="30" font-weight="900" fill="#39FF6A">▶ ARGUS
 <animate attributeName="opacity" values="1;0.55;1" dur="1s" begin="0s" repeatCount="indefinite"/></text>
+<text x="864" y="48" font-family="Courier New, monospace" font-size="19" font-weight="900" fill="#C7D8F2" text-anchor="end">EM DESENVOLVIMENTO ▾</text>
 </svg>
