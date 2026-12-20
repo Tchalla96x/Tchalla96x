@@ -20,57 +20,15 @@
 ## <img src="profile/title-projects.svg" width="900" alt="03 / Projetos em destaque" />
 
 <p align="center">
-  <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="profile/project-zuntryx.svg" width="49%" alt="Universo Zuntryx — agentes de IA" /></a>
-  <a href="projects/argus.md"><img src="profile/project-argus.svg" width="49%" alt="ARGUS — controle e rastreabilidade de NF-e" /></a>
-  <a href="projects/ignis.md"><img src="profile/project-ignis.svg" width="49%" alt="IGNIS — gestão de inflamáveis" /></a>
+  <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="profile/project-zuntryx.svg" width="900" alt="Universo Zuntryx — agentes de IA" /></a>
+  <a href="projects/argus.md"><img src="profile/project-argus.svg" width="900" alt="ARGUS — controle e rastreabilidade de NF-e" /></a>
+  <a href="projects/ignis.md"><img src="profile/project-ignis.svg" width="900" alt="IGNIS — gestão de inflamáveis" /></a>
 </p>
 
 <p align="center"><sub>Repositórios privados por contexto de operação real. Clique nos cards para a página completa de cada projeto; o Zuntryx abre direto no Base44.</sub></p>
 
-<details>
-<summary><strong>Universo Zuntryx — o que é</strong></summary>
 
-<br>
 
-Um universo vivo de agentes de IA com cidades, hierarquia e sala de
-conferência coletiva, prototipado no Base44 e em evolução para aplicativo
-próprio.
-
-**[Entrar no universo →](https://zyntrix-ai-8cc84769.base44.app/universozyntrix)** ·
-**[Página do projeto →](projects/zuntryx.md)**
-
-</details>
-
-<details>
-<summary><strong>ARGUS — o que ele resolve</strong></summary>
-
-<br>
-
-Documento fiscal parado sem dono é o problema: chega, ninguém sabe onde está,
-a divergência não tem responsável e o SLA estoura em silêncio. O ARGUS
-acompanha cada NF-e e declaração de conteúdo do recebimento à liberação para
-armazenagem, com conferência, fila de tratativa, alerta de SLA, indicadores,
-auditoria e painel de TV. Perfis ADMIN, OPERACIONAL, TRATATIVA e TV somente
-leitura.
-
-**[Página completa do projeto →](projects/argus.md)**
-
-</details>
-
-<details>
-<summary><strong>IGNIS — o que ele propõe</strong></summary>
-
-<br>
-
-Controle de inflamáveis não pode depender de planilha e memória: quantidade,
-local, validade, compatibilidade e responsável precisam ser rastreáveis. O
-IGNIS é minha iniciativa pessoal para esse controle, estudada a partir de
-ANAC 458/2017, NR-20 e RBAC 145, sem alegar certificação. Está em pausa
-enquanto consolido o ARGUS.
-
-**[Página completa do projeto →](projects/ignis.md)**
-
-</details>
 
 ## <img src="profile/title-skills.svg" width="900" alt="04 / Competências" />
 
