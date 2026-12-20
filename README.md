@@ -20,9 +20,9 @@
 ## <img src="profile/title-projects.svg" width="900" alt="03 / Projetos em destaque" />
 
 <p align="center">
-  <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="profile/project-zuntryx.svg" width="640" alt="Universo Zuntryx — agentes de IA" /></a>
-  <a href="projects/argus.md"><img src="profile/project-argus.svg" width="640" alt="ARGUS — controle e rastreabilidade de NF-e" /></a>
-  <a href="projects/ignis.md"><img src="profile/project-ignis.svg" width="640" alt="IGNIS — gestão de inflamáveis" /></a>
+  <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="profile/project-zuntryx.svg" width="900" alt="Universo Zuntryx — agentes de IA" /></a>
+  <a href="projects/argus.md"><img src="profile/project-argus.svg" width="900" alt="ARGUS — controle e rastreabilidade de NF-e" /></a>
+  <a href="projects/ignis.md"><img src="profile/project-ignis.svg" width="900" alt="IGNIS — gestão de inflamáveis" /></a>
 </p>
 
 <p align="center"><sub>Repositórios privados por contexto de operação real. Clique nos cards para a página completa de cada projeto; o Zuntryx abre direto no Base44.</sub></p>
@@ -73,11 +73,6 @@
 ### Atividade recente
 
 <!--START_SECTION:activity-->
-1. Add files via upload · 20/12/2026
-2. Refactor activity update workflow for README · 20/12/2026
-3. Remove README commit step if no changes · 20/12/2026
-4. Update README.md · 20/12/2026
-5. Enhance README update workflow with recent activity · 20/12/2026
 <!--END_SECTION:activity-->
 
 ## <img src="profile/title-contact.svg" width="900" alt="07 / Contato" />
