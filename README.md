@@ -27,13 +27,62 @@
 ## 03 / Projetos em destaque
 
 <p align="center">
-  <img src="profile/project-argus.svg" alt="ARGUS" width="440" />
-  <img src="profile/project-ignis.svg" alt="IGNIS" width="440" />
+  <a href="projects/argus.md"><img src="profile/project-argus.svg" alt="ARGUS — controle e rastreabilidade de NF-e" width="900" /></a>
 </p>
 
+<details>
+<summary><strong>ARGUS — o que ele resolve</strong></summary>
+
+<br>
+
+Documento fiscal parado sem dono é o problema: chega, ninguém sabe onde está,
+a divergência não tem responsável e o SLA estoura em silêncio. O ARGUS
+acompanha cada NF-e e declaração de conteúdo do recebimento à liberação para
+armazenagem, com conferência, fila de tratativa, alerta de SLA, indicadores,
+auditoria e painel de TV. Perfis ADMIN, OPERACIONAL, TRATATIVA e TV somente
+leitura. Repositório privado por contexto de operação real.
+
+**[Página completa do projeto →](projects/argus.md)**
+
+</details>
+
 <p align="center">
-  <img src="profile/project-zuntryx.svg" alt="Universo Zuntryx" width="440" />
+  <a href="projects/ignis.md"><img src="profile/project-ignis.svg" alt="IGNIS — gestão de inflamáveis" width="900" /></a>
 </p>
+
+<details>
+<summary><strong>IGNIS — o que ele propõe</strong></summary>
+
+<br>
+
+Controle de inflamáveis não pode depender de planilha e memória: quantidade,
+local, validade, compatibilidade e responsável precisam ser rastreáveis. O
+IGNIS é minha iniciativa pessoal para esse controle, estudada a partir de
+ANAC 458/2017, NR-20 e RBAC 145, sem alegar certificação. Está em pausa
+enquanto consolido o ARGUS. Repositório privado.
+
+**[Página completa do projeto →](projects/ignis.md)**
+
+</details>
+
+<p align="center">
+  <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="profile/project-zuntryx.svg" alt="Universo Zuntryx — agentes de IA" width="900" /></a>
+</p>
+
+<details>
+<summary><strong>Universo Zuntryx — o que é</strong></summary>
+
+<br>
+
+Um universo vivo de agentes de IA com cidades, hierarquia e sala de
+conferência coletiva, prototipado no Base44 e em evolução para aplicativo
+próprio. Não há código público porque a versão atual vive na plataforma;
+o universo em si é o produto, e o card acima abre ele direto.
+
+**[Entrar no universo →](https://zyntrix-ai-8cc84769.base44.app/universozyntrix)** ·
+**[Página do projeto →](projects/zuntryx.md)**
+
+</details>
 
 ## 04 / Competências
 
