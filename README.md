@@ -79,11 +79,11 @@
 ### Atividade recente
 
 <!--START_SECTION:activity-->
-1. generated · 20/12/2026
-2. Add files via upload · 20/12/2026
-3. Add gamer version badge to README · 20/12/2026
-4. Update about-card.svg with new text and colors · 20/12/2026
-5. Add project-ignis.svg file · 20/12/2026
+1. Change project status for IGNIS · 21/12/2026
+2. Update ATLAS project image to version 2 · 21/12/2026
+3. Add files via upload · 21/12/2026
+4. Add ATLAS project section to README · 21/12/2026
+5. generated · 20/12/2026
 <!--END_SECTION:activity-->
 
 ## <img src="profile/title-contact.svg" width="900" alt="07 / Contato" />
