@@ -51,7 +51,7 @@ Conferência documental, divergências, liberação, auditoria e SLA de 24 horas
 
 **★ IGNIS — Gestão de materiais inflamáveis**
 
-Controle e conformidade a partir de ANAC 458/2017, NR-20 e RBAC 145. Status: em construção, código privado.
+Controle e conformidade a partir de ANAC 458/2017, NR-20 e RBAC 145. Status: em pausa, código privado.
 
 <a href="projects/ignis.md"><img src="https://img.shields.io/badge/CONTINUE-IGNIS-FF8A24?style=for-the-badge&labelColor=080C20" alt="Continue IGNIS" /></a>
 
