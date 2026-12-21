@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="220" viewBox="0 0 900 220">
+<rect width="900" height="220" fill="#080C20"/>
+<rect y="0" width="900" height="6" fill="#246BFF">
+<animate attributeName="fill" values="#246BFF;#52E5FF;#A855F7;#246BFF" dur="2.4s" repeatCount="indefinite"/></rect>
+<g font-family="Courier New, monospace" font-weight="900" text-anchor="middle">
+<text x="450" y="62" font-size="30" fill="#FFD34E" letter-spacing="3">★ GAME OVER ★
+<animate attributeName="opacity" values="1;0.4;1" dur="1.4s" repeatCount="indefinite"/></text>
+<text x="450" y="112" font-size="24" fill="#F1F1FF">© 2026 MÁRCIO PATRICK — TCHALLA96X</text>
+<text x="450" y="150" font-size="21" fill="#8FA8D8">TODOS OS DIREITOS RESERVADOS</text>
+<text x="450" y="192" font-size="20" fill="#52E5FF">INSERT COIN TO CONTINUE ▶
+<animate attributeName="opacity" values="1;0.25;1" dur="1s" repeatCount="indefinite"/></text>
+</g></svg>

@@ -1,8 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
-<rect width="900" height="280" fill="#081233"/>
-<rect x="10" y="10" width="880" height="260" fill="#0B1A45" stroke="#587EFF" stroke-width="5">
-<animate attributeName="stroke" values="#587EFF;#52E5FF;#A855F7;#587EFF" dur="3s" repeatCount="indefinite"/></rect>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#17306E"/><stop offset="1" stop-color="#081233"/></linearGradient></defs>
+<rect width="900" height="300" fill="url(#g)"/>
+<rect x="8" y="8" width="884" height="284" fill="none" stroke="#FF5EA8" stroke-width="5">
+<animate attributeName="stroke" values="#FF5EA8;#52E5FF;#A855F7;#FF5EA8" dur="3s" repeatCount="indefinite"/></rect>
+<g fill="#FFD34E"><circle cx="830" cy="44" r="4"><animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/></circle>
+<circle cx="790" cy="70" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.3s" repeatCount="indefinite"/></circle>
+<circle cx="855" cy="90" r="3"><animate attributeName="opacity" values="1;0.2;1" dur="0.8s" repeatCount="indefinite"/></circle></g>
 <g font-family="Courier New, monospace" font-weight="900">
-<text x="50" y="66" font-size="32" fill="#FFD34E">▶ OBJETIVO PROFISSIONAL
-<animate attributeName="opacity" values="1;0.6;1" dur="1.6s" repeatCount="indefinite"/></text>
-<text x="50" y="118" font-size="25" fill="#F1F1FF">Desenvolver soluções inteligentes que</text><text x="50" y="160" font-size="25" fill="#F1F1FF">conectem operações, tecnologia,</text><text x="50" y="202" font-size="25" fill="#F1F1FF">dados e automação.</text></g></svg>
+<text x="46" y="62" font-size="34" fill="#FF5EA8">▶ OBJETIVO PROFISSIONAL
+<animate attributeName="opacity" values="1;0.65;1" dur="1.6s" repeatCount="indefinite"/></text>
+<g font-size="28" fill="#F1F1FF">
+<text x="46" y="134">Desenvolver soluções inteligentes que</text>
+<text x="46" y="182">conectem <tspan fill="#52E5FF">operações</tspan>, <tspan fill="#39FF6A">tecnologia</tspan>,</text>
+<text x="46" y="230"><tspan fill="#FFD34E">dados</tspan> e <tspan fill="#FF5EA8">automação</tspan>.</text>
+<rect x="46" y="252" width="808" height="8" fill="#246BFF">
+<animate attributeName="fill" values="#246BFF;#52E5FF;#A855F7;#246BFF" dur="2.4s" repeatCount="indefinite"/></rect></g></g></svg>

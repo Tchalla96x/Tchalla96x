@@ -1,8 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320">
-<rect width="900" height="320" fill="#081233"/>
-<rect x="10" y="10" width="880" height="300" fill="#0B1A45" stroke="#587EFF" stroke-width="5">
-<animate attributeName="stroke" values="#587EFF;#52E5FF;#A855F7;#587EFF" dur="3s" repeatCount="indefinite"/></rect>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" stop-color="#17306E"/><stop offset="1" stop-color="#081233"/></linearGradient></defs>
+<rect width="900" height="330" fill="url(#g)"/>
+<rect x="8" y="8" width="884" height="314" fill="none" stroke="#52E5FF" stroke-width="5">
+<animate attributeName="stroke" values="#52E5FF;#52E5FF;#A855F7;#52E5FF" dur="3s" repeatCount="indefinite"/></rect>
+<g fill="#FFD34E"><circle cx="830" cy="44" r="4"><animate attributeName="opacity" values="1;0.2;1" dur="1s" repeatCount="indefinite"/></circle>
+<circle cx="790" cy="70" r="3"><animate attributeName="opacity" values="0.2;1;0.2" dur="1.3s" repeatCount="indefinite"/></circle>
+<circle cx="855" cy="90" r="3"><animate attributeName="opacity" values="1;0.2;1" dur="0.8s" repeatCount="indefinite"/></circle></g>
 <g font-family="Courier New, monospace" font-weight="900">
-<text x="50" y="66" font-size="32" fill="#FFD34E">▶ HABILIDADES
-<animate attributeName="opacity" values="1;0.6;1" dur="1.6s" repeatCount="indefinite"/></text>
-<text x="50" y="118" font-size="25" fill="#F1F1FF">LOGÍSTICA   █████████░</text><text x="50" y="160" font-size="25" fill="#F1F1FF">SISTEMAS    ████████░░</text><text x="50" y="202" font-size="25" fill="#F1F1FF">DADOS       ██████░░░░</text><text x="50" y="244" font-size="25" fill="#F1F1FF">IA          ███████░░░</text></g></svg>
+<text x="46" y="62" font-size="34" fill="#52E5FF">▶ HABILIDADES
+<animate attributeName="opacity" values="1;0.65;1" dur="1.6s" repeatCount="indefinite"/></text>
+<text x="46" y="120" font-size="25" fill="#F1F1FF">LOGÍSTICA</text>
+<rect x="250" y="96" width="430" height="28" fill="#000" stroke="#587EFF" stroke-width="3"/>
+<rect x="254" y="100" width="0" height="20" fill="#39FF6A">
+<animate attributeName="width" values="0;387" dur="1.6s" fill="freeze"/></rect>
+<text x="700" y="120" font-size="25" fill="#39FF6A">90%</text><text x="46" y="174" font-size="25" fill="#F1F1FF">SISTEMAS</text>
+<rect x="250" y="150" width="430" height="28" fill="#000" stroke="#587EFF" stroke-width="3"/>
+<rect x="254" y="154" width="0" height="20" fill="#52E5FF">
+<animate attributeName="width" values="0;344" dur="1.6s" fill="freeze"/></rect>
+<text x="700" y="174" font-size="25" fill="#52E5FF">80%</text><text x="46" y="228" font-size="25" fill="#F1F1FF">DADOS</text>
+<rect x="250" y="204" width="430" height="28" fill="#000" stroke="#587EFF" stroke-width="3"/>
+<rect x="254" y="208" width="0" height="20" fill="#FFD34E">
+<animate attributeName="width" values="0;258" dur="1.6s" fill="freeze"/></rect>
+<text x="700" y="228" font-size="25" fill="#FFD34E">60%</text><text x="46" y="282" font-size="25" fill="#F1F1FF">IA</text>
+<rect x="250" y="258" width="430" height="28" fill="#000" stroke="#587EFF" stroke-width="3"/>
+<rect x="254" y="262" width="0" height="20" fill="#FF5EA8">
+<animate attributeName="width" values="0;301" dur="1.6s" fill="freeze"/></rect>
+<text x="700" y="282" font-size="25" fill="#FF5EA8">70%</text></g></svg>
