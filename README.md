@@ -79,11 +79,11 @@
 ### Atividade recente
 
 <!--START_SECTION:activity-->
-1. generated · 21/12/2026
-2. Change project status for IGNIS · 21/12/2026
-3. Update ATLAS project image to version 2 · 21/12/2026
-4. Add files via upload · 21/12/2026
-5. Add ATLAS project section to README · 21/12/2026
+1. Fix width attribute in ATLAS project image · 22/12/2026
+2. Adjust ATLAS project image width in README · 22/12/2026
+3. Update README.md · 22/12/2026
+4. Add files via upload · 22/12/2026
+5. Update ARGUS link in GAMER.md · 22/12/2026
 <!--END_SECTION:activity-->
 
 ## <img src="profile/title-contact.svg" width="900" alt="07 / Contato" />
