@@ -29,7 +29,7 @@
   <a href="projects/ignis.md"><img src="profile/project-ignis.svg" width="900" alt="IGNIS — gestão de inflamáveis" /></a>
 </p>
 <p align="center">
-  <a href="projects/atlas.md"><img src="profile/project-atlas-v2.svg" width="100%" alt="ATLAS — controle de estoque e materiais, em planejamento" /></a>
+  <a href="projects/atlas.md"><img src="profile/project-atlas-v3.svg" width="100%" alt="ATLAS — controle de estoque e materiais, em planejamento" /></a>
 </p>
 <p align="center"><sub>Repositórios privados por contexto de operação real. Clique nos cards para a página completa de cada projeto; o Zuntryx abre direto no Base44.</sub></p>
 
