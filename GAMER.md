@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tchalla96x.github.io/argus/"><img src="profile-gamer/missao-argus.png" width="49%" alt="Missão ARGUS — em desenvolvimento" /></a>
+  <a href="https://tchalla96x.github.io/argus-demo/"><img src="profile-gamer/missao-argus.png" width="49%" alt="Missão ARGUS — em desenvolvimento" /></a>
   <a href="projects/ignis.md"><img src="profile-gamer/missao-ignis.png" width="49%" alt="Missão IGNIS — em construção" /></a>
 </p>
 
