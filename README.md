@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="GAMER.md"><img src="https://img.shields.io/badge/INSERT%20COIN-VERSAO%20GAMER-FF2E9E?style=for-the-badge&labelColor=080C20" alt="Versão gamer" /></a>
+  <a href="GAMER.md"><img src="profile/insert-coin.svg" width="460" alt="INSERT COIN — Versão gamer" /></a>
 </p>
 
 <div align="center">
