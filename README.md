@@ -25,7 +25,7 @@
 
 <p align="center">
   <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="profile/project-zuntryx.svg" width="900" alt="Universo Zuntryx — agentes de IA" /></a>
-  <a href="projects/argus.md"><img src="profile/project-argus.svg" width="900" alt="ARGUS — controle e rastreabilidade de NF-e" /></a>
+  <a href="https://tchalla96x.github.io/argus-demo/"><img src="profile/project-argus.svg" width="900" alt="ARGUS — controle e rastreabilidade de NF-e" /></a>
   <a href="projects/ignis.md"><img src="profile/project-ignis.svg" width="900" alt="IGNIS — gestão de inflamáveis" /></a>
 </p>
 <p align="center">
