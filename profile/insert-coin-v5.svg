@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="92" viewBox="0 0 640 92" role="img">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#FF2E9E"/><stop offset="0.5" stop-color="#D84FD8"/><stop offset="1" stop-color="#7B2CBF"/>
+</linearGradient>
+<filter id="glow" x="-20%" y="-40%" width="140%" height="180%">
+<feGaussianBlur stdDeviation="7" result="blur"/>
+<feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<g filter="url(#glow)">
+<animateTransform attributeName="transform" type="matrix" values="1 0 0 1 0 0;1.045 0 0 1.045 -14.4 -2.07;1 0 0 1 0 0" dur="0.9s" repeatCount="indefinite"/>
+<rect x="20" y="16" width="600" height="60" rx="30" fill="url(#g)">
+<animate attributeName="opacity" values="1;0.62;1" dur="0.9s" repeatCount="indefinite"/>
+</rect>
+<rect x="20" y="16" width="600" height="60" rx="30" fill="none" stroke="#FFD34E" stroke-width="3">
+<animate attributeName="stroke-width" values="3;8;3" dur="0.9s" repeatCount="indefinite"/>
+<animate attributeName="opacity" values="1;0.25;1" dur="0.9s" repeatCount="indefinite"/>
+</rect>
+<text x="320" y="54" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="1">INSERT COIN — VERSÃO GAMER ▶</text>
+</g>
+</svg>
