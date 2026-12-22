@@ -31,60 +31,16 @@
   <img src="profile-gamer/missoes-titulo.png" width="100%" alt="Missões em destaque" />
 </p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<details>
-<summary><img src="profile-gamer/missao-argus.png" width="100%" alt="Missão ARGUS" /></summary>
+<p align="center">
+  <a href="https://tchalla96x.github.io/argus/"><img src="profile-gamer/missao-argus.png" width="49%" alt="Missão ARGUS — em desenvolvimento" /></a>
+  <a href="projects/ignis.md"><img src="profile-gamer/missao-ignis.png" width="49%" alt="Missão IGNIS — em construção" /></a>
+</p>
 
-**★ ARGUS — Controle e rastreabilidade operacional**
+<p align="center">
+  <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="profile-gamer/missao-zuntryx.png" width="49%" alt="Missão ZUNTRYX — projeto pessoal" /></a>
+  <a href="projects/atlas.md"><img src="profile-gamer/missao-atlas.png" width="49%" alt="Missão ATLAS — planejamento" /></a>
+</p>
 
-Conferência documental, divergências, liberação, auditoria e SLA de 24 horas. Status: em desenvolvimento pessoal, código privado.
-
-<a href="projects/argus.md"><img src="https://img.shields.io/badge/CONTINUE-ARGUS-39FF6A?style=for-the-badge&labelColor=080C20" alt="Continue ARGUS" /></a>
-
-</details>
-</td>
-<td width="50%" valign="top">
-<details>
-<summary><img src="profile-gamer/missao-ignis.png" width="100%" alt="Missão IGNIS" /></summary>
-
-**★ IGNIS — Gestão de materiais inflamáveis**
-
-Controle e conformidade a partir de ANAC 458/2017, NR-20 e RBAC 145. Status: em pausa, código privado.
-
-<a href="projects/ignis.md"><img src="https://img.shields.io/badge/CONTINUE-IGNIS-FF8A24?style=for-the-badge&labelColor=080C20" alt="Continue IGNIS" /></a>
-
-</details>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<details>
-<summary><img src="profile-gamer/missao-zuntryx.png" width="100%" alt="Missão Zuntryx" /></summary>
-
-**★ ZUNTRYX — Ecossistema de agentes de IA**
-
-Universo interativo com cidades, agentes e sala de conferência. Status: projeto pessoal ativo, jogável agora.
-
-<a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="https://img.shields.io/badge/CONTINUE-JOGAR-FF5EA8?style=for-the-badge&labelColor=080C20" alt="Continue Zuntryx" /></a>
-
-</details>
-</td>
-<td width="50%" valign="top">
-<details>
-<summary><img src="profile-gamer/missao-atlas.png" width="100%" alt="Missão ATLAS" /></summary>
-
-**★ ATLAS — Controle de estoque e materiais**
-
-Cadastro, entrada e saída, saldo pelo histórico e alerta de estoque mínimo. Status: em planejamento, começando pelo README e modelo de dados.
-
-<a href="projects/atlas.md"><img src="https://img.shields.io/badge/CONTINUE-ATLAS-52E5FF?style=for-the-badge&labelColor=080C20" alt="Continue ATLAS" /></a>
-
-</details>
-</td>
-</tr>
-</table>
 
 
 
