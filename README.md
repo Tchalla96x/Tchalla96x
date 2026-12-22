@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="GAMER.md"><img src="profile/insert-coin-v4.svg" width="560" alt="INSERT COIN — Versão gamer" /></a>
+  <a href="GAMER.md"><img src="profile/insert-coin-v5.svg" width="560" alt="INSERT COIN — Versão gamer" /></a>
 </p>
 
 <div align="center">
