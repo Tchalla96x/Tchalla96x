@@ -25,13 +25,13 @@
 
 <p align="center">
   <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="profile/project-zuntryx.svg" width="900" alt="Universo Zuntryx — agentes de IA" /></a>
-  <a href="https://tchalla96x.github.io/argus-demo/"><img src="profile/project-argus-v2.svg" width="900" alt="ARGUS — sistema Full Stack de controle e rastreabilidade de NF-e em ambiente controlado" /></a>
+  <a href="https://tchalla96x.github.io/argus-demo/"><img src="profile/project-argus-v4.svg" width="900" alt="ARGUS — sistema Full Stack de controle e rastreabilidade de NF-e em desenvolvimento" /></a>
   <a href="projects/ignis.md"><img src="profile/project-ignis.svg" width="900" alt="IGNIS — gestão de inflamáveis" /></a>
 </p>
 <p align="center">
   <a href="projects/atlas.md"><img src="profile/project-atlas-v3.svg" width="900" alt="ATLAS — controle de estoque e materiais, em planejamento" /></a>
 </p>
-<p align="center"><sub>Repositórios privados por contexto de operação real. O card do ARGUS abre a demonstração navegável em HTML, com dados fictícios; o sistema roda em ambiente controlado, com frontend, API e PostgreSQL separados. O Zuntryx abre direto no Base44.</sub></p>
+<p align="center"><sub>Repositórios privados por contexto de operação real. O card do ARGUS abre a demonstração navegável em HTML; o sistema está em desenvolvimento contínuo, com frontend, API e PostgreSQL separados. O Zuntryx abre direto no Base44.</sub></p>
 
 
 
@@ -58,7 +58,7 @@
 <kbd>PostgreSQL</kbd> <kbd>CI/CD</kbd> <kbd>Variáveis de ambiente</kbd> <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>GitHub Actions</kbd> <kbd>VS Code</kbd> <kbd>Base44</kbd>
 
 <p align="center">
-  <img src="profile/architecture-argus.svg" width="900" alt="Arquitetura do ARGUS: frontend React, API Node.js, PostgreSQL e entrega com CI/CD" />
+  <img src="profile/architecture-argus-v2.svg" width="900" alt="Arquitetura do ARGUS: frontend React, API Node.js, PostgreSQL e entrega com CI/CD" />
 </p>
 
 ## <img src="profile/title-stats.svg" width="900" alt="06 / Atividade" />
@@ -83,11 +83,11 @@
 ### Atividade recente
 
 <!--START_SECTION:activity-->
-1. Add files via upload · 31/12/2026
-2. Update Zuntryx universe link · 31/12/2026
-3. generated · 31/12/2026
-4. generated · 29/12/2026
-5. generated · 27/12/2026
+1. generated · 31/12/2026
+2. generated · 29/12/2026
+3. generated · 27/12/2026
+4. generated · 26/12/2026
+5. generated · 25/12/2026
 <!--END_SECTION:activity-->
 
 ## <img src="profile/title-contact.svg" width="900" alt="07 / Contato" />
