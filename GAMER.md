@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="profile-gamer/divisor-estrelas-v2.svg" width="100%" alt="" />
+  <img src="profile-gamer/divisor-estrelas-v5.svg" width="100%" alt="" />
 </p>
 
 <p align="center">
@@ -23,12 +23,12 @@
 </p>
 
 <p align="center">
-  <img src="profile-gamer/divisor-estrelas-v2.svg" width="100%" alt="" />
+  <img src="profile-gamer/divisor-estrelas-v5.svg" width="100%" alt="" />
 </p>
 
 
 <p align="center">
-  <img src="profile-gamer/missoes-titulo.png" width="100%" alt="Missões em destaque" />
+  <img src="profile-gamer/missoes-titulo-v2.svg" width="100%" alt="Missões em destaque" />
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@
 
 
 <p align="center">
-  <img src="profile-gamer/divisor-estrelas-v2.svg" width="100%" alt="" />
+  <img src="profile-gamer/divisor-estrelas-v5.svg" width="100%" alt="" />
 </p>
 
 <p align="center">

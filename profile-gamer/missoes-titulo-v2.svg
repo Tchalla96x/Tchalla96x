@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="74" viewBox="0 0 900 74">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#0B1D4D"/><stop offset=".55" stop-color="#102A66"/><stop offset="1" stop-color="#081638"/></linearGradient></defs>
+<rect width="900" height="74" fill="#080C20"/>
+<path d="M28 8 H560 Q590 8 610 28 L640 48 Q655 62 685 62 H872 Q892 62 892 42 V32 Q892 8 868 8 H28 Q8 8 8 30 V44 Q8 62 28 62 H300" fill="url(#g)" stroke="#52E5FF" stroke-width="3" stroke-linejoin="round"/>
+<path d="M28 15 H548 Q572 15 590 32 L616 48 Q628 55 650 55 H872" fill="none" stroke="#246BFF" stroke-width="2" opacity=".8"/>
+<circle cx="48" cy="37" r="19" fill="#081638" stroke="#FFD34E" stroke-width="3"/>
+<text x="48" y="46" text-anchor="middle" font-family="Courier New, monospace" font-size="25" font-weight="900" fill="#FFD34E">★</text>
+<text x="82" y="48" font-family="Courier New, monospace" font-size="31" font-weight="900" letter-spacing="3" fill="#FFD34E">MISSÕES EM DESTAQUE</text>
+<g fill="#52E5FF"><circle cx="700" cy="28" r="4"/><circle cx="735" cy="28" r="4" opacity=".65"/><circle cx="770" cy="28" r="4" opacity=".4"/><circle cx="805" cy="28" r="4" opacity=".25"/></g>
+<path d="M680 44 H845" stroke="#52E5FF" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+</svg>
