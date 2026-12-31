@@ -8,7 +8,7 @@
 
 ## Abrir o universo
 
-**[Entrar no Universo Zuntryx](https://zyntrix-ai-8cc84769.base44.app/universozyntrix)**
+**[Entrar no Universo Zuntryx](https://zyntrix-ai-8cc84769.base44.app/)**
 
 ## O que é
 
