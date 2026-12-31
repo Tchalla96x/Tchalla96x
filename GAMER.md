@@ -15,15 +15,15 @@
 </p>
 
 <p align="center">
-  <img src="profile-gamer/divisor-animado.svg" width="100%" alt="" />
+  <img src="profile-gamer/divisor-estrelas-v2.svg" width="100%" alt="" />
 </p>
 
 <p align="center">
-  <img src="profile-gamer/inventario.png" width="100%" alt="Inventário tecnológico" />
+  <img src="profile-gamer/inventario-v2.png" width="100%" alt="Inventário tecnológico" />
 </p>
 
 <p align="center">
-  <img src="profile-gamer/divisor-animado.svg" width="100%" alt="" />
+  <img src="profile-gamer/divisor-estrelas-v2.svg" width="100%" alt="" />
 </p>
 
 
@@ -32,7 +32,7 @@
 </p>
 
 <p align="center">
-  <a href="https://tchalla96x.github.io/argus-demo/"><img src="profile-gamer/missao-argus.png" width="49%" alt="Missão ARGUS — em desenvolvimento" /></a>
+  <a href="https://tchalla96x.github.io/argus-demo/"><img src="profile-gamer/missao-argus-v3.png" width="49%" alt="Missão ARGUS — em desenvolvimento, demonstração HTML" /></a>
   <a href="projects/ignis.md"><img src="profile-gamer/missao-ignis.png" width="49%" alt="Missão IGNIS — em construção" /></a>
 </p>
 
@@ -48,7 +48,11 @@
 
 
 <p align="center">
-  <img src="profile-gamer/divisor-animado.svg" width="100%" alt="" />
+  <img src="profile-gamer/divisor-estrelas-v2.svg" width="100%" alt="" />
+</p>
+
+<p align="center">
+  <img src="profile-gamer/fase-deploy-argus-v2.svg" width="100%" alt="Fase desbloqueada: deploy do ARGUS com frontend, API, PostgreSQL e CI/CD" />
 </p>
 
 <p align="center">
@@ -56,11 +60,11 @@
 </p>
 
 <p align="center">
-  <img src="profile-gamer/habilidades.svg" width="100%" alt="Habilidades" />
+  <img src="profile-gamer/habilidades-v2.svg" width="100%" alt="Habilidades" />
 </p>
 
 <p align="center">
-  <img src="profile-gamer/conquistas.svg" width="100%" alt="Conquistas" />
+  <img src="profile-gamer/conquistas-v3.svg" width="100%" alt="Conquistas" />
 </p>
 
 <p align="center">
