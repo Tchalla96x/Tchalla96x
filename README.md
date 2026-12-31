@@ -25,13 +25,13 @@
 
 <p align="center">
   <a href="https://zyntrix-ai-8cc84769.base44.app/universozyntrix"><img src="profile/project-zuntryx.svg" width="900" alt="Universo Zuntryx — agentes de IA" /></a>
-  <a href="https://tchalla96x.github.io/argus-demo/"><img src="profile/project-argus.svg" width="900" alt="ARGUS — controle e rastreabilidade de NF-e" /></a>
+  <a href="https://tchalla96x.github.io/argus-demo/"><img src="profile/project-argus-v2.svg" width="900" alt="ARGUS — sistema Full Stack de controle e rastreabilidade de NF-e em ambiente controlado" /></a>
   <a href="projects/ignis.md"><img src="profile/project-ignis.svg" width="900" alt="IGNIS — gestão de inflamáveis" /></a>
 </p>
 <p align="center">
   <a href="projects/atlas.md"><img src="profile/project-atlas-v3.svg" width="900" alt="ATLAS — controle de estoque e materiais, em planejamento" /></a>
 </p>
-<p align="center"><sub>Repositórios privados por contexto de operação real. Clique nos cards para a página completa de cada projeto; o Zuntryx abre direto no Base44.</sub></p>
+<p align="center"><sub>Repositórios privados por contexto de operação real. O card do ARGUS abre a demonstração navegável em HTML, com dados fictícios; o sistema roda em ambiente controlado, com frontend, API e PostgreSQL separados. O Zuntryx abre direto no Base44.</sub></p>
 
 
 
@@ -39,23 +39,27 @@
 ## <img src="profile/title-skills.svg" width="900" alt="04 / Competências" />
 
 <p align="center">
-  <img src="profile/skills.svg" width="900" alt="Operação, sistemas, dados e IA" />
+  <img src="profile/skills-v2.svg" width="900" alt="Operação, sistemas Full Stack, dados, deploy e IA" />
 </p>
 
 ## <img src="profile/title-stack.svg" width="900" alt="05 / Tecnologias" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,js,nodejs,express,py,postgres,git,github,vscode&theme=dark&perline=10" alt="React, Vite, JavaScript, Node.js, Express, Python, PostgreSQL, Git, GitHub e VS Code" />
+  <img src="https://skillicons.dev/icons?i=react,vite,ts,js,nodejs,express,py,postgres,git,github,vscode&theme=dark&perline=11" alt="React, Vite, TypeScript, JavaScript, Node.js, Express, Python, PostgreSQL, Git, GitHub e VS Code" />
 </p>
 
 ◆ **LINGUAGENS**<br>
-<kbd>JavaScript</kbd> <kbd>Python</kbd> <kbd>SQL</kbd>
+<kbd>TypeScript</kbd> <kbd>JavaScript</kbd> <kbd>Python</kbd> <kbd>SQL</kbd>
 
 ◆ **WEB E BACKEND**<br>
-<kbd>React</kbd> <kbd>Vite</kbd> <kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>APIs REST</kbd>
+<kbd>React</kbd> <kbd>Vite</kbd> <kbd>Node.js</kbd> <kbd>Express</kbd> <kbd>APIs REST</kbd> <kbd>JWT</kbd> <kbd>RBAC</kbd>
 
-◆ **DADOS E FERRAMENTAS**<br>
-<kbd>PostgreSQL</kbd> <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>GitHub Actions</kbd> <kbd>VS Code</kbd> <kbd>Base44</kbd>
+◆ **DADOS, DEPLOY E FERRAMENTAS**<br>
+<kbd>PostgreSQL</kbd> <kbd>CI/CD</kbd> <kbd>Variáveis de ambiente</kbd> <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>GitHub Actions</kbd> <kbd>VS Code</kbd> <kbd>Base44</kbd>
+
+<p align="center">
+  <img src="profile/architecture-argus.svg" width="900" alt="Arquitetura do ARGUS: frontend React, API Node.js, PostgreSQL e entrega com CI/CD" />
+</p>
 
 ## <img src="profile/title-stats.svg" width="900" alt="06 / Atividade" />
 
