@@ -39,7 +39,7 @@
 ## <img src="profile/title-skills.svg" width="900" alt="04 / Competências" />
 
 <p align="center">
-  <img src="profile/skills-v2.svg" width="900" alt="Operação, sistemas Full Stack, dados, deploy e IA" />
+  <img src="profile/skills-v3.svg" width="900" alt="Operação, sistemas Full Stack, dados, deploy e IA" />
 </p>
 
 ## <img src="profile/title-stack.svg" width="900" alt="05 / Tecnologias" />
